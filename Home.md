@@ -30,7 +30,7 @@ URI,  Type of data
 Category_Browsable  
 Category_Launcher  
 * Extras  
-*Flags  
+* Flags  
 * Example implicit intent  
 ```  
 // Create the text message with a string
