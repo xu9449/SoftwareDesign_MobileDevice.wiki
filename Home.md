@@ -61,4 +61,6 @@ if (sendIntent.resolveActivity(getPackageManager()) != null) {
     startActivity(chooser);
 }
 
-```
+```   
+  
+Main thread vs. Background thread   
